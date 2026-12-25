@@ -1,16 +1,48 @@
-## Hi there 👋
+## Hi there 👋 I'm Prathima
 
-<!--
-**Prathima1506/Prathima1506** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE(AIML) Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student intrested in software Development 
+and building practical projects. I'm continuously learning and improving my programming skills.
+
+💻 Technical Skills
+* Python
+* HTML
+* CSS
+* SQL(learning)
+* Java(learnin)
+
+🚀 My Projects
+Student event Registration portal
+* Built using python, Flask,MySQL,HTML and CSS
+
+📚 Academic Projects
+* java ATM & Calculator
+* Student & Employee CRUD
+* Java JDBC & OOP
+* Quiz App
+* Word Finder Game
+* Ecommerce Website
+
+🌱 Currently Learning
+* Data Structures & Algorithms
+* Full Stack Development
+
+🎯 Career Goals
+To become a skilled software developer and gain real-world industry experience.
+
+⭐ Thanks for visiting my profile!
+
+
+
+
+
+
+
+
+
+
+
+
